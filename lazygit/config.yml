@@ -1,0 +1,20 @@
+customCommands:
+  # Files panel, Ctrl-a: suggest commit messages for the staged changes,
+  # pick one, edit it if you like, Enter commits.
+  - key: <c-a>
+    context: files
+    description: Suggest a commit message
+    prompts:
+      - type: menuFromCommand
+        title: Suggested commit messages
+        key: Choice
+        command: bash -c "$HOME/.config/nvim/claude/commit-messages.sh"
+        filter: ^(?P<msg>.+)$
+        valueFormat: '{{ .msg }}'
+        labelFormat: '{{ .msg | green }}'
+      - type: input
+        title: Commit message (Enter commits, Esc cancels)
+        key: Message
+        initialValue: '{{ .Form.Choice }}'
+    command: git commit -m {{ .Form.Message | quote }}
+    loadingText: Committing...

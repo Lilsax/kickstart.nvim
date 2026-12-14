@@ -1,0 +1,25 @@
+{
+  "name": "Neovim hacker green",
+  "base": "dark",
+  "overrides": {
+    "claude": "#00ff41",
+    "claudeShimmer": "#b6ffc8",
+    "clawd_body": "#00ff41",
+    "briefLabelClaude": "#00ff41",
+    "claudeBlue_FOR_SYSTEM_SPINNER": "#00d936",
+    "claudeBlueShimmer_FOR_SYSTEM_SPINNER": "#5dffa8",
+    "permission": "#00d936",
+    "permissionShimmer": "#5dffa8",
+    "suggestion": "#5dffa8",
+    "remember": "#5dffa8",
+    "ide": "#19c37d",
+    "professionalBlue": "#19c37d",
+    "briefLabelYou": "#5dffa8",
+    "rate_limit_fill": "#00d936",
+    "selectionBg": "#0f4d26",
+    "promptBorder": "#16161e",
+    "promptBorderShimmer": "#16161e",
+    "autoAccept": "#19c37d",
+    "autoAcceptShimmer": "#5dffa8"
+  }
+}
